@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /stats-0cb879edadb6
+
+Sitemap: https://xz556.github.io/sitemap.xml
