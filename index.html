@@ -1,4 +1,113 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><title>AdLapse: EU businesses that stopped their Meta ads</title>
-<meta http-equiv="refresh" content="0; url=/stopped-meta-ads/"><link rel="canonical" href="https://xz556.github.io/stopped-meta-ads/"></head>
-<body><p><a href="/stopped-meta-ads/">EU businesses that stopped their Facebook and Instagram ads, by country and niche</a> · <a href="https://adlapse.netlify.app/">AdLapse</a></p></body></html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AdLapse: EU businesses that just stopped their Meta ads</title>
+<meta name="description" content="AdLapse finds local businesses in the EU that ran Facebook and Instagram ads and stopped 30 to 90 days ago, with contacts, a lead score and a ready first email in their language.">
+<meta property="og:title" content="AdLapse: EU businesses that just stopped their Meta ads">
+<meta property="og:description" content="Warm leads for Meta ads agencies and freelancers: businesses that already paid for ads and stopped. Built on the official Meta Ad Library API.">
+<link rel="canonical" href="https://xz556.github.io/">
+<meta property="og:url" content="https://xz556.github.io/">
+<link rel="icon" type="image/svg+xml" href="/logo.svg">
+<link rel="alternate icon" type="image/png" href="/logo.png">
+<style>
+:root{--ink:#111827;--muted:#4b5563;--line:#e5e7eb;--accent:#1d4ed8;--bg:#f9fafb}
+*{box-sizing:border-box}body{margin:0;font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:#fff}
+.wrap{max-width:900px;margin:0 auto;padding:0 24px}
+header{border-bottom:1px solid var(--line)}header .wrap{display:flex;align-items:center;gap:12px;height:64px}
+header b{font-size:19px}
+.hero{padding:64px 0 40px}h1{font-size:40px;line-height:1.15;margin:0 0 16px;letter-spacing:-.02em}
+.lead{font-size:20px;color:var(--muted);max-width:720px;margin:0 0 28px}
+.btn{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;padding:14px 24px;border-radius:8px;font-weight:600}
+.note{color:var(--muted);font-size:15px;margin-top:12px}
+section{padding:40px 0;border-top:1px solid var(--line)}h2{font-size:26px;margin:0 0 16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.card{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:18px}.card h3{margin:0 0 6px;font-size:17px}.card p{margin:0;color:var(--muted);font-size:15px}
+table.t{border-collapse:collapse;width:100%;font-size:15px}table.t th,table.t td{border-bottom:1px solid var(--line);padding:8px 10px;text-align:left;white-space:nowrap}table.t th{background:var(--bg)}table.t td:last-child{font-weight:700;color:#b91c1c}
+ol li{margin-bottom:6px}footer{padding:32px 0;color:var(--muted);font-size:14px;border-top:1px solid var(--line)}
+form.rq{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:24px;max-width:560px;margin-top:8px}form.rq h2{margin:0 0 4px}form.rq label{display:block;font-weight:600;font-size:15px;margin-top:14px}form.rq input,form.rq select{display:block;width:100%;margin-top:6px;padding:12px;font:inherit;font-weight:400;color:var(--ink);background:#fff;border:1px solid #9ca3af;border-radius:8px}form.rq input:focus,form.rq select:focus{outline:2px solid var(--accent);outline-offset:1px;border-color:var(--accent)}form.rq button{margin-top:18px;border:0;font:inherit;font-weight:600;cursor:pointer;width:100%}form.rq button[disabled]{opacity:.6;cursor:wait}.hp{position:absolute;left:-9999px}.msg{margin:14px 0 0}.err{color:#b91c1c}[hidden]{display:none!important}a{color:var(--accent)}a.btn{color:#fff}footer a{color:var(--muted)}
+@media(max-width:600px){h1{font-size:30px}.lead{font-size:18px}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><img src="/logo.svg" alt="AdLapse logo" width="32" height="32" style="display:block"><b>AdLapse</b></div></header>
+<main class="wrap">
+<div class="hero">
+<h1>Free list of EU businesses that just stopped their Meta ads</h1>
+<p class="lead">They already know paid social works and they had a budget. Usually the freelancer left or the agency contract ended. Tell us your niche and country, and we will send you 20 to 30 of them with contacts.</p>
+<form class="rq" id="request" method="post" target="_blank" action="https://docs.google.com/forms/d/e/1FAIpQLSc91PfPcQYZfdSkCsLo9Z4raruTlMUN4wJxhbUqZNjTlHxYFQ/formResponse">
+<h2>Get your free list</h2>
+<p class="note" style="margin:0">No sign-up, no payment.</p>
+<label>Niche<input name="entry.975989912" id="niche" list="niches" required maxlength="120" placeholder="Dentists, beauty salons, gyms..."></label>
+<datalist id="niches"><option>Dentists</option><option>Beauty salons</option><option>Hair salons</option><option>Physiotherapists</option><option>Fitness studios</option><option>Restaurants</option><option>Real estate agencies</option><option>Car repair garages</option><option>Lawyers</option><option>Online shops</option></datalist>
+<label>Country<select name="entry.324372337" id="country" required><option value="">Choose an EU country</option><option>Austria</option><option>Belgium</option><option>Bulgaria</option><option>Croatia</option><option>Cyprus</option><option>Czechia</option><option>Denmark</option><option>Estonia</option><option>Finland</option><option>France</option><option>Germany</option><option>Greece</option><option>Hungary</option><option>Ireland</option><option>Italy</option><option>Latvia</option><option>Lithuania</option><option>Luxembourg</option><option>Malta</option><option>Netherlands</option><option>Poland</option><option>Portugal</option><option>Romania</option><option>Slovakia</option><option>Slovenia</option><option>Spain</option><option>Sweden</option></select></label>
+<label>Where to send the list<input name="entry.1022202893" id="contact" required minlength="5" maxlength="200" placeholder="Email, LinkedIn or WhatsApp"></label>
+<input type="hidden" name="entry.1830907648" id="source" value="landing">
+<div class="hp" aria-hidden="true"><label>Leave empty<input id="website" tabindex="-1" autocomplete="off"></label></div>
+<button class="btn" type="submit">Get my free list</button>
+<p class="msg err" id="fail" role="alert" hidden>The request did not go through. Please check your connection and try again.</p>
+<p class="note">We aim to send it within 3 working days. If there are too few businesses in your niche, we will tell you. Your contact is stored in Google Forms, used only to send this list and ask what you think of it, and deleted on request.</p>
+</form>
+<div class="card" id="done" role="status" tabindex="-1" style="max-width:560px" hidden><h3>Request received</h3><p id="donetext"></p></div>
+</div>
+
+<section>
+<h2>What you get for each business</h2>
+<p>Only businesses with an email or a phone number go into your list.</p>
+<div class="grid">
+<div class="card"><h3>Contacts</h3><p>Website, email, phone, WhatsApp and social profiles found on the business website.</p></div>
+<div class="card"><h3>Ad history</h3><p>Number of ads, first and last ad date, targeted city, and a link to all their ads in the Meta Ad Library.</p></div>
+<div class="card"><h3>Lead score 0 to 100</h3><p>Based on past reach, how many ads they ran, for how long, and how recently they stopped. Results are sorted by it.</p></div>
+<div class="card"><h3>Ready first email</h3><p>Written in German, French, Spanish, Italian, Dutch, Polish or Portuguese, mentioning when their ads stopped.</p></div>
+</div>
+</section>
+
+<section>
+<h2>Example output</h2>
+<div style="overflow-x:auto"><table class="t"><tr><th>Country</th><th>Niche</th><th>City</th><th>Ads</th><th>First ad</th><th>Last ad</th><th>Days without ads</th></tr><tr><td>DE</td><td>Dentist</td><td>Hamburg</td><td>2</td><td>2026-09-24</td><td>2026-10-07</td><td>67</td></tr><tr><td>DE</td><td>Physio</td><td>Kitzingen</td><td>1</td><td>2026-11-02</td><td>2026-11-13</td><td>30</td></tr><tr><td>FR</td><td>Beauty</td><td>Corenc</td><td>1</td><td>2026-09-17</td><td>2026-09-30</td><td>74</td></tr><tr><td>IT</td><td>Dentist</td><td>Siena</td><td>4</td><td>2026-10-26</td><td>2026-11-06</td><td>37</td></tr><tr><td>ES</td><td>Beauty</td><td>Alicante</td><td>1</td><td>2026-10-26</td><td>2026-11-01</td><td>42</td></tr><tr><td>NL</td><td>Dentist</td><td>Gouda</td><td>7</td><td>2026-10-16</td><td>2026-10-31</td><td>43</td></tr><tr><td>PL</td><td>Physio</td><td>Dąbrowa Chełmińska</td><td>11</td><td>2026-09-18</td><td>2026-10-20</td><td>54</td></tr><tr><td>AT</td><td>Dentist</td><td>Pflach</td><td>5</td><td>2026-08-26</td><td>2026-10-07</td><td>67</td></tr></table></div>
+<p class="note">From a real run on 13 December 2026. Business names, websites and contacts are left out here; the actual export contains them.</p>
+</section>
+
+<section>
+<h2>How it works</h2>
+<ol>
+<li>You tell us your niche, the country and where to send the list.</li>
+<li>We search the official Meta Ad Library for businesses in that niche whose ads stopped 30 to 90 days ago.</li>
+<li>We remove anyone who is advertising again, big brands and foreign pages, and check that each business has an email or a phone number.</li>
+<li>You receive 20 to 30 businesses in a spreadsheet. In return we only ask what was useful and what was not.</li>
+</ol>
+<p>Recent test runs: 319 businesses in Germany across 4 niches, 432 in Spain across 6.</p>
+</section>
+
+<section>
+<h2>Why only the EU</h2>
+<p>Under the EU Digital Services Act, Meta publishes all ads shown in the EU, with dates, targeted locations and who paid for them, and keeps them visible for about a year. Outside the EU this data exists only for political ads. AdLapse reads only this public transparency data: no scraping, no login, no personal data of private users.</p>
+<p><a class="btn" href="#request">Get your free list</a></p>
+</section>
+
+<section>
+<h2>Prefer to run searches yourself?</h2>
+<p>AdLapse is also a self-service tool on Apify: your own keywords, any EU country, weekly updates to Google Sheets. It costs $5 per 1,000 businesses. <a href="https://apify.com/xz55_6/adlapse-stopped-meta-ads">Open AdLapse on Apify</a>, <a href="https://youtu.be/tCnlrp8HFZQ">watch the 1-minute demo</a> or see <a href="/stopped-meta-ads/">numbers by country and niche</a>.</p>
+</section>
+</main>
+<footer><div class="wrap">AdLapse. Data source: Meta Ad Library API. Not affiliated with Meta.</div></footer>
+<script>
+(function(){
+var f=document.getElementById('request'),$=function(i){return document.getElementById(i)},q=new URLSearchParams(location.search);
+if(q.get('niche'))$('niche').value=q.get('niche').slice(0,120);
+if(q.get('country'))[].forEach.call($('country').options,function(o){if(o.value===q.get('country'))$('country').value=o.value});
+var ref='';try{ref=document.referrer?new URL(document.referrer).hostname+new URL(document.referrer).pathname:''}catch(e){}
+$('source').value=['landing',q.get('utm_source'),ref].filter(Boolean).join(' | ').slice(0,200);
+f.addEventListener('submit',function(e){
+e.preventDefault();if($('website').value)return;
+var b=f.querySelector('button');b.disabled=true;b.textContent='Sending...';$('fail').hidden=true;
+fetch(f.action,{method:'POST',mode:'no-cors',body:new URLSearchParams(new FormData(f))}).then(function(){
+$('donetext').textContent='We will prepare a list for "'+$('niche').value+'" in '+$('country').value+' and send it to '+$('contact').value+', usually within 3 working days.';
+f.hidden=true;$('done').hidden=false;$('done').focus();
+}).catch(function(){b.disabled=false;b.textContent='Get my free list';$('fail').hidden=false});
+});
+})();
+</script>
+</body>
+</html>
